@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Shopping Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🛒 Voice Shopping Assistant</h1>
+            <p>Manage your shopping list with voice or text</p>
+        </header>
+
+        <section class="command-box">
+            <input
+                type="text"
+                id="commandInput"
+                placeholder="Try: add 2 milk"
+            >
+
+            <button onclick="sendCommand()">
+                Add
+            </button>
+
+            <button id="voiceButton" onclick="startVoice()">
+                🎤 Voice
+            </button>
+        </section>
+
+        <p id="status"></p>
+
+        <section class="add-box">
+            <input
+                type="text"
+                id="itemName"
+                placeholder="Item name"
+            >
+
+            <input
+                type="number"
+                id="itemQuantity"
+                placeholder="Quantity"
+                value="1"
+                min="1"
+            >
+
+            <input
+                type="text"
+                id="itemCategory"
+                placeholder="Category"
+                value="Other"
+            >
+
+            <button onclick="addItem()">
+                Add Item
+            </button>
+        </section>
+
+        <section class="card">
+            <h2>🛍️ Shopping List</h2>
+            <div id="shoppingList">
+                <p>No items yet.</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>🔎 Product Search</h2>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search products..."
+                >
+
+                <button onclick="searchProducts()">
+                    Search
+                </button>
+            </div>
+
+            <div id="searchResults"></div>
+        </section>
+
+        <section class="card">
+            <h2>💡 Recommendations</h2>
+
+            <button onclick="getRecommendations()">
+                Get Recommendations
+            </button>
+
+            <div id="recommendations"></div>
+        </section>
+
+        <section class="card">
+            <h2>🔄 Substitute Suggestions</h2>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="substituteInput"
+                    placeholder="Enter product"
+                >
+
+                <button onclick="getSubstitutes()">
+                    Find
+                </button>
+            </div>
+
+            <div id="substitutes"></div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
