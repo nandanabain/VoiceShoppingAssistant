@@ -39,8 +39,8 @@ VoiceShoppingAssistant/
 ├── data/
 ├── .gitignore
 └── README.md
-
-## Approach
+```
+##Approach
 
 I developed a web-based Voice Shopping Assistant that allows users to manage their shopping list using both voice and text commands. The application uses FastAPI for the backend and HTML, CSS, and JavaScript for the frontend. Voice input is handled using the Web Speech API, and recognized commands are displayed to the user before submission to provide visual feedback and allow corrections.
 
